@@ -88,7 +88,11 @@ function Hero() {
 
   return (
     <section ref={ref} className="bg-garden relative overflow-hidden">
-      <motion.div style={{ y: decorY }} className="pointer-events-none absolute inset-0" aria-hidden="true">
+      <motion.div
+        style={{ y: decorY }}
+        className="pointer-events-none absolute inset-0"
+        aria-hidden="true"
+      >
         <Leaf className="animate-float absolute left-[1%] top-4 hidden size-9 text-leaf lg:block" />
         <Heart className="animate-float-slow absolute left-[46%] top-8 hidden size-6 text-accent/70 sm:block" />
         <Sparkles className="animate-float absolute bottom-24 left-[8%] size-7 text-gold" />
@@ -120,7 +124,10 @@ function Hero() {
         </div>
 
         <div className="animate-in fade-in zoom-in-95 fill-mode-both relative mx-auto w-full max-w-xl delay-200 duration-1000">
-          <div className="absolute -inset-3 rotate-2 rounded-[2.75rem] border-2 border-gold/60" aria-hidden="true" />
+          <div
+            className="absolute -inset-3 rotate-2 rounded-[2.75rem] border-2 border-gold/60"
+            aria-hidden="true"
+          />
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] shadow-lift">
             <motion.img
               style={{ y: imageY }}
@@ -239,7 +246,10 @@ function MadeWithCare() {
   return (
     <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-2 lg:gap-16">
       <Reveal className="relative">
-        <div className="absolute -inset-3 -rotate-2 rounded-[2.5rem] bg-leaf/30" aria-hidden="true" />
+        <div
+          className="absolute -inset-3 -rotate-2 rounded-[2.5rem] bg-leaf/30"
+          aria-hidden="true"
+        />
         <img
           src={feitoComCarinho.url}
           alt="Mãos finalizando uma caixa de presente com laço de cetim laranja"
@@ -248,7 +258,10 @@ function MadeWithCare() {
           height={1050}
           className="relative aspect-[4/3] w-full rounded-[2.25rem] object-cover shadow-lift"
         />
-        <GiftBox3D size={52} className="animate-float-slow absolute -bottom-6 -right-2 sm:right-6" />
+        <GiftBox3D
+          size={52}
+          className="animate-float-slow absolute -bottom-6 -right-2 sm:right-6"
+        />
       </Reveal>
       <Reveal delay={0.1} className="text-center lg:text-left">
         <p className="font-script text-2xl text-accent">Presentes feitos com carinho</p>

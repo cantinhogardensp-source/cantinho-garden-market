@@ -40,8 +40,16 @@ export function Footer() {
         <nav aria-label="Navegação do rodapé">
           <h2 className="text-lg font-semibold text-gold">Navegação</h2>
           <ul className="mt-4 space-y-2 text-sm">
-            <li><Link to="/" className={linkClass}>Início</Link></li>
-            <li><Link to="/sobre" className={linkClass}>Sobre nós</Link></li>
+            <li>
+              <Link to="/" className={linkClass}>
+                Início
+              </Link>
+            </li>
+            <li>
+              <Link to="/sobre" className={linkClass}>
+                Sobre nós
+              </Link>
+            </li>
             <li>
               <Link to="/produtos" search={{ categoria: ALL_CATEGORIES }} className={linkClass}>
                 Produtos
@@ -62,7 +70,11 @@ export function Footer() {
                 Lembrancinhas
               </Link>
             </li>
-            <li><Link to="/contato" className={linkClass}>Contato</Link></li>
+            <li>
+              <Link to="/contato" className={linkClass}>
+                Contato
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -98,9 +110,21 @@ export function Footer() {
         <div>
           <h2 className="text-lg font-semibold text-gold">Informações</h2>
           <ul className="mt-4 space-y-2 text-sm">
-            <li><Link to="/politica-de-privacidade" className={linkClass}>Política de Privacidade</Link></li>
-            <li><Link to="/termos-de-uso" className={linkClass}>Termos de Uso</Link></li>
-            <li><Link to="/contato" className={linkClass}>Informações de atendimento</Link></li>
+            <li>
+              <Link to="/politica-de-privacidade" className={linkClass}>
+                Política de Privacidade
+              </Link>
+            </li>
+            <li>
+              <Link to="/termos-de-uso" className={linkClass}>
+                Termos de Uso
+              </Link>
+            </li>
+            <li>
+              <Link to="/contato" className={linkClass}>
+                Informações de atendimento
+              </Link>
+            </li>
           </ul>
           <div className="mt-6 flex gap-3">
             <a

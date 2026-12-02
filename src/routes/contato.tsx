@@ -27,9 +27,21 @@ export const Route = createFileRoute("/contato")({
 });
 
 const steps = [
-  { icon: MessageCircleHeart, title: "1. Chame no WhatsApp", text: "Conte a ocasião, quem vai receber e a sua ideia de presente." },
-  { icon: Sparkles, title: "2. Personalize", text: "Ajudamos você a escolher os itens, as cores e os detalhes." },
-  { icon: PackageCheck, title: "3. Combine a entrega", text: "Valores, prazos, entrega e pagamento são combinados no atendimento." },
+  {
+    icon: MessageCircleHeart,
+    title: "1. Chame no WhatsApp",
+    text: "Conte a ocasião, quem vai receber e a sua ideia de presente.",
+  },
+  {
+    icon: Sparkles,
+    title: "2. Personalize",
+    text: "Ajudamos você a escolher os itens, as cores e os detalhes.",
+  },
+  {
+    icon: PackageCheck,
+    title: "3. Combine a entrega",
+    text: "Valores, prazos, entrega e pagamento são combinados no atendimento.",
+  },
 ];
 
 function ContactPage() {
