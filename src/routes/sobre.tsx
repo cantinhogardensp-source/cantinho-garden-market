@@ -29,10 +29,26 @@ export const Route = createFileRoute("/sobre")({
 });
 
 const values = [
-  { icon: HandHeart, title: "Carinho", text: "Cada presente é preparado como se fosse para alguém da nossa família." },
-  { icon: Palette, title: "Criatividade", text: "Ideias diferentes para surpreender de um jeito só seu." },
-  { icon: Gem, title: "Exclusividade", text: "Personalizamos os detalhes para que nenhum presente seja igual a outro." },
-  { icon: ShieldCheck, title: "Confiança e qualidade", text: "Capricho na montagem, do primeiro contato até a entrega." },
+  {
+    icon: HandHeart,
+    title: "Carinho",
+    text: "Cada presente é preparado como se fosse para alguém da nossa família.",
+  },
+  {
+    icon: Palette,
+    title: "Criatividade",
+    text: "Ideias diferentes para surpreender de um jeito só seu.",
+  },
+  {
+    icon: Gem,
+    title: "Exclusividade",
+    text: "Personalizamos os detalhes para que nenhum presente seja igual a outro.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Confiança e qualidade",
+    text: "Capricho na montagem, do primeiro contato até a entrega.",
+  },
 ];
 
 function AboutPage() {
@@ -62,8 +78,8 @@ function AboutPage() {
             presentes personalizados com atenção a cada detalhe.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            Você conta a ocasião e quem vai receber, e nós ajudamos a montar uma surpresa com a
-            sua cara. Todo o atendimento é feito de pertinho, pelo WhatsApp.
+            Você conta a ocasião e quem vai receber, e nós ajudamos a montar uma surpresa com a sua
+            cara. Todo o atendimento é feito de pertinho, pelo WhatsApp.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
             <WhatsAppLink message={WHATSAPP_MESSAGES.general} className={btnPrimary}>

@@ -3,7 +3,13 @@ import { Menu } from "lucide-react";
 import { useState } from "react";
 
 import logo from "@/assets/logo-cantinho-garden.webp.asset.json";
-import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import { ALL_CATEGORIES } from "@/data/catalog";
 import { SITE, WHATSAPP_MESSAGES } from "@/lib/site";
 import { btnPrimary } from "./buttons";
@@ -11,8 +17,7 @@ import { WhatsAppIcon } from "./icons";
 import { WhatsAppLink } from "./WhatsAppLink";
 
 type NavItem =
-  | { label: string; to: "/" | "/sobre" | "/contato" }
-  | { label: string; categoria: string };
+  { label: string; to: "/" | "/sobre" | "/contato" } | { label: string; categoria: string };
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Início", to: "/" },
@@ -38,8 +43,7 @@ export function NavLink({
   const click = onNavigate ? { onClick: onNavigate } : {};
   const location = useRouterState({ select: (state) => state.location });
   if ("categoria" in item) {
-    const current =
-      new URLSearchParams(location.searchStr).get("categoria") ?? ALL_CATEGORIES;
+    const current = new URLSearchParams(location.searchStr).get("categoria") ?? ALL_CATEGORIES;
     const active = location.pathname === "/produtos" && current === item.categoria;
     return (
       <Link
@@ -72,7 +76,11 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-gold/40 bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-4 py-2 sm:px-6">
-        <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="Cantinho Garden — início">
+        <Link
+          to="/"
+          className="flex min-w-0 items-center gap-3"
+          aria-label="Cantinho Garden — início"
+        >
           <img
             src={logo.url}
             alt="Logo Cantinho Garden"
@@ -117,7 +125,10 @@ export function Header() {
             >
               <Menu className="size-6" />
             </SheetTrigger>
-            <SheetContent side="right" className="flex w-[min(22rem,88vw)] flex-col gap-6 bg-background">
+            <SheetContent
+              side="right"
+              className="flex w-[min(22rem,88vw)] flex-col gap-6 bg-background"
+            >
               <div className="flex items-center gap-3">
                 <img
                   src={logo.url}
@@ -127,7 +138,9 @@ export function Header() {
                   className="size-12 rounded-full object-cover ring-2 ring-gold/70"
                 />
                 <div>
-                  <SheetTitle className="font-script text-2xl text-primary">Cantinho Garden</SheetTitle>
+                  <SheetTitle className="font-script text-2xl text-primary">
+                    Cantinho Garden
+                  </SheetTitle>
                   <SheetDescription>{SITE.tagline}</SheetDescription>
                 </div>
               </div>

@@ -31,9 +31,9 @@ function TermsPage() {
           title: "Sobre o catálogo",
           body: (
             <p>
-              Este site apresenta os produtos e serviços do Cantinho Garden. As fotos marcadas
-              como “Imagem ilustrativa” servem de referência: cada presente é montado sob
-              encomenda e pode variar em itens, cores e embalagens.
+              Este site apresenta os produtos e serviços do Cantinho Garden. As fotos marcadas como
+              “Imagem ilustrativa” servem de referência: cada presente é montado sob encomenda e
+              pode variar em itens, cores e embalagens.
             </p>
           ),
         },
@@ -51,8 +51,8 @@ function TermsPage() {
           title: "Conteúdo do site",
           body: (
             <p>
-              A marca, a logo, os textos e as imagens deste site pertencem ao Cantinho Garden e
-              não podem ser reproduzidos sem autorização.
+              A marca, a logo, os textos e as imagens deste site pertencem ao Cantinho Garden e não
+              podem ser reproduzidos sem autorização.
             </p>
           ),
         },

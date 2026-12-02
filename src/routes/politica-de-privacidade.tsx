@@ -31,8 +31,8 @@ function PrivacyPage() {
           title: "Informações que este site coleta",
           body: (
             <p>
-              Este site é um catálogo. Ele não possui cadastro, formulários ou área de compra, e
-              não solicita os seus dados pessoais para ser navegado.
+              Este site é um catálogo. Ele não possui cadastro, formulários ou área de compra, e não
+              solicita os seus dados pessoais para ser navegado.
             </p>
           ),
         },
@@ -40,8 +40,8 @@ function PrivacyPage() {
           title: "Atendimento pelo WhatsApp e Instagram",
           body: (
             <p>
-              Ao clicar nos botões de contato, você é direcionado(a) ao WhatsApp ou ao Instagram.
-              As informações que você enviar nessas conversas são usadas apenas para atender o seu
+              Ao clicar nos botões de contato, você é direcionado(a) ao WhatsApp ou ao Instagram. As
+              informações que você enviar nessas conversas são usadas apenas para atender o seu
               pedido e ficam sujeitas também às políticas dessas plataformas.
             </p>
           ),
@@ -50,9 +50,9 @@ function PrivacyPage() {
           title: "Armazenamento no seu navegador",
           body: (
             <p>
-              Guardamos no seu navegador, somente durante a visita, a informação de que a janela
-              de atendimento já foi exibida, para que ela não apareça repetidamente. Esse registro
-              é apagado quando você fecha a aba.
+              Guardamos no seu navegador, somente durante a visita, a informação de que a janela de
+              atendimento já foi exibida, para que ela não apareça repetidamente. Esse registro é
+              apagado quando você fecha a aba.
             </p>
           ),
         },

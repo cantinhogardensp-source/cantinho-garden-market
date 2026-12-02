@@ -1,13 +1,13 @@
 # Cantinho Garden Market
 
-Item	Configuração
-WhatsApp	(11) 92731-3654
-Instagram	@Cantinho.Garden
-Cor principal	Verde #315C35
-Cor de destaque	Laranja #D88945
-Atendimento	Pop-up após 15 segundos
-Catálogo	Produtos editáveis
-Layout	Mobile e desktop
+Item Configuração
+WhatsApp (11) 92731-3654
+Instagram @Cantinho.Garden
+Cor principal Verde #315C35
+Cor de destaque Laranja #D88945
+Atendimento Pop-up após 15 segundos
+Catálogo Produtos editáveis
+Layout Mobile e desktop
 
 This project was built with [Lovable](https://lovable.dev).
 

@@ -108,7 +108,8 @@
 
   --shadow-soft: 0 10px 30px -18px color-mix(in oklab, var(--forest) 55%, transparent);
   --shadow-lift: 0 28px 50px -24px color-mix(in oklab, var(--forest) 70%, transparent);
-  --gradient-garden: radial-gradient(
+  --gradient-garden:
+    radial-gradient(
       60rem 30rem at 85% -10%,
       color-mix(in oklab, var(--leaf) 45%, transparent),
       transparent 70%

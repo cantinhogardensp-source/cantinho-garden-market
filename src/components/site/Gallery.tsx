@@ -14,7 +14,11 @@ export function Gallery() {
 
   return (
     <div>
-      <div className="mt-8 flex flex-wrap justify-center gap-2" role="group" aria-label="Filtrar galeria">
+      <div
+        className="mt-8 flex flex-wrap justify-center gap-2"
+        role="group"
+        aria-label="Filtrar galeria"
+      >
         {[ALL, ...galleryGroups].map((name) => (
           <button
             key={name}
