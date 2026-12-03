@@ -35,7 +35,8 @@ use the editor.
 - Contact channels and every WhatsApp message come from `src/lib/site.ts` (`SITE`, `WHATSAPP_MESSAGES`, `whatsappLink`); never hard-code a wa.me URL or the phone number in a component. Why: one place to change the number or wording.
 - Site chrome (Header, Footer, WhatsApp float, help pop-up, music player) is mounted once in `src/routes/__root.tsx`; shared UI lives in `src/components/site/`. Why: every page keeps the same shell.
 - The catalog category filter is the `categoria` search param on `/produtos`, not component state. Why: header, footer and category cards deep-link to a filtered catalog.
-- Images and audio are CDN assets referenced through `src/assets/*.asset.json`; only the favicon is a real file in `public/`. Why: keeps binaries out of the repo.
+- Images and audio are referenced through `src/assets/*.asset.json`, and each pointer's file is also committed at `public` + its `url` (`public/__l5e/assets-v1/<id>/<name>`); add the copy whenever a pointer is added. Why: the same URLs must work on Netlify, outside Lovable hosting.
+- Netlify hosting is configured in `netlify.toml` (`NITRO_PRESET=netlify`, publish `dist`); never pin a nitro preset in `vite.config.ts`. Why: Lovable builds must keep their own target.
 - Colours and fonts are tokens in `src/styles.css` (brand palette in oklch); components use the tokens, never hex or raw colour utilities. Why: the brand palette is fixed by the owner.
 - No dark theme: the site has a single light brand theme. Why: the brand identity is cream/green/orange.
 - Site copy is Brazilian Portuguese; keep `lang="pt-BR"`.

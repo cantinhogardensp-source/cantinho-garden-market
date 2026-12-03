@@ -1,0 +1,15 @@
+# Hospedagem no Netlify. O Netlify lê este arquivo sozinho ao importar o repositório.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Gera o site no formato do Netlify (páginas estáticas em dist/ + função de servidor).
+  NITRO_PRESET = "netlify"
+
+# Fotos e música ficam em public/__l5e/assets-v1/<id>/<arquivo>; o endereço nunca muda.
+[[headers]]
+  for = "/__l5e/assets-v1/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
